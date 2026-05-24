@@ -1,0 +1,27 @@
+{
+  "ping_hosts": [
+    "google.com",
+    "8.8.8.8",
+    "1.1.1.1",
+    "github.com"
+  ],
+  "ping_count": 4,
+  "dns_hosts": [
+    "google.com",
+    "github.com",
+    "stackoverflow.com",
+    "cloudflare.com"
+  ],
+  "port_checks": [
+    { "host": "google.com",    "port": 80,  "label": "google.com HTTP"  },
+    { "host": "google.com",    "port": 443, "label": "google.com HTTPS" },
+    { "host": "github.com",    "port": 443, "label": "github.com HTTPS" },
+    { "host": "8.8.8.8",       "port": 53,  "label": "Google DNS"       }
+  ],
+  "http_checks": [
+    "https://www.google.com",
+    "https://github.com",
+    "https://httpbin.org/get"
+  ],
+  "log_file": "diagnostics.log"
+}
